@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>plusForm Channel Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="privacy.html">Privacy Policy</a></nav>
+<h1>plusForm Channel Manager</h1>
+<p class="meta">A private, single-channel internal tool</p>
+
+<p>plusForm Channel Manager is a set of command-line scripts that the owner of the YouTube channel
+<a href="https://www.youtube.com/@plusFormMathison">不會寫程式 plusForm (@plusFormMathison)</a>
+runs on their own computer to publish and manage videos on that one channel.</p>
+
+<h2>Who uses it</h2>
+<p>Only the channel owner. There is no public website, no sign-up and no other users.
+This page exists so that reviewers can see what the tool is and read its privacy policy.</p>
+
+<h2>What it does with YouTube API Services</h2>
+<ul>
+<li>Uploads the owner's own videos and schedules them (<code>videos.insert</code>, <code>videos.update</code>).</li>
+<li>Uploads Traditional Chinese and English captions made by the owner (<code>captions.insert</code>).</li>
+<li>Adds videos to the owner's own playlists (<code>playlistItems.insert</code>) and sets thumbnails for long-form videos (<code>thumbnails.set</code>).</li>
+<li>Reads the channel's own video list and statistics for a private weekly report (<code>videos.list</code>, <code>channels.list</code>, YouTube Analytics API).</li>
+</ul>
+<p>It does not read or change any other channel, and it does not collect data about viewers or other users.</p>
+
+<h2>More</h2>
+<p>See the <a href="privacy.html">Privacy Policy</a>. This tool uses YouTube API Services; by using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+</main>
+</body>
+</html>
